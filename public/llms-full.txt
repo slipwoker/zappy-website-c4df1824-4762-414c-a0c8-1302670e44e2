@@ -2,13 +2,13 @@
 
 An online store dedicated to selling photos or art prints. The business focuses on e-commerce for visual artwork, enabling customers to browse and purchase images directly through the website.
 
-Source: https://mofi-c4df1824.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את עולם הוויניל עם שרוולי MOFI — MOFI
 
-URL: https://mofi-c4df1824.zappy5.app
+URL: https://example.com
 Description: חנות האונליין המובילה לרכישת שרוולי תקליטים איכותיים והדפסי אמנות בלעדיים. היכנסו עכשיו לדפדף בקולקציות החדשות ולשדרג את אוסף המוזיקה והעיצוב שלכם עם MOFI.
 
 גלה את עולם הוויניל עם שרוולי MOFI — MOFI
@@ -496,7 +496,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## עצבו את הצליל: קולקציות שרוולים מעוררות השראה — MOFI
 
-URL: https://mofi-c4df1824.zappy5.app/collections-styling
+URL: https://example.com/collections-styling
 Description: צללו לעולם של קולקציות ועיצוב ויניל ייחודיים. גלו שרוולי מאסטר מקוריים של MOFI ופתרונות סטיילינג שיהפכו כל תקליט ליצירת אמנות. התחילו לעצב את האוסף שלכם עוד היום.
 
 עצבו את הצליל: קולקציות שרוולים מעוררות השראה — MOFI
@@ -1029,7 +1029,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## מאחורי הסאונד: הסיפור הלא מסונן של MOFI — MOFI
 
-URL: https://mofi-c4df1824.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את התשוקה שמאחורי MOFI – המותג שמחבר בין אומנות ויזואלית לעולם התקליטים. למה אנחנו יוצרים שרוולים חיצוניים מושלמים? קראו את הסיפור המלא והצטרפו למסע שלנו.
 
 מאחורי הסאונד: הסיפור הלא מסונן של MOFI — MOFI
@@ -1485,7 +1485,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## דברו ויניל: צרו איתנו קשר עכשיו — MOFI
 
-URL: https://mofi-c4df1824.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם שאלה על שרוולי מאסטר של MOFI או זקוקים לייעוץ אישי לרכישה? מלאו את הטופס וקבלו מענה מהיר מצוות המומחים שלנו. נשמח לשמוע מכם ולעזור לכם למצוא את המושלם.
 
 דברו ויניל: צרו איתנו קשר עכשיו — MOFI
@@ -2004,7 +2004,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## מוצרים
 
-URL: https://mofi-c4df1824.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - MOFI
 
 מוצרים - MOFI
@@ -2258,7 +2258,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## עגלת קניות
 
-URL: https://mofi-c4df1824.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - MOFI
@@ -2488,7 +2488,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## תשלום
 
-URL: https://mofi-c4df1824.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - MOFI
@@ -2904,7 +2904,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## התחברות
 
-URL: https://mofi-c4df1824.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - MOFI
@@ -3141,7 +3141,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## החשבון שלי
 
-URL: https://mofi-c4df1824.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - MOFI
@@ -3533,7 +3533,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## ההזמנה התקבלה!
 
-URL: https://mofi-c4df1824.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - MOFI
@@ -3787,7 +3787,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## מדיניות החזרות
 
-URL: https://mofi-c4df1824.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - MOFI
@@ -4070,7 +4070,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## פרטי המוצר
 
-URL: https://mofi-c4df1824.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - MOFI
 
 פרטי המוצר - MOFI
@@ -4302,7 +4302,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## מוצרים
 
-URL: https://mofi-c4df1824.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - MOFI
 
 מוצרים - MOFI
@@ -4558,7 +4558,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## מדיניות פרטיות
 
-URL: https://mofi-c4df1824.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4832,7 +4832,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## הצהרת נגישות
 
-URL: https://mofi-c4df1824.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5115,7 +5115,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## תנאי שימוש
 
-URL: https://mofi-c4df1824.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5417,7 +5417,7 @@ MOFI היא גלריה מקוונת לאמנות וצילום, המציעה הד
 
 ## תודה רבה - MOFI
 
-URL: https://mofi-c4df1824.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית ל-MOFI. הודעתך התקבלה בהצלחה ונחזור אליך בהקדם. אנו מתמחים במוצרי mofi record sleeves מקוריים.
 
 תודה רבה - MOFI

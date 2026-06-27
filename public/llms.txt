@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://mofi-c4df1824.zappy5.app
+https://example.com
 חנות האונליין המובילה לרכישת שרוולי תקליטים איכותיים והדפסי אמנות בלעדיים. היכנסו עכשיו לדפדף בקולקציות החדשות ולשדרג את אוסף המוזיקה והעיצוב שלכם עם MOFI.
 
 ### קולקציות ועיצוב
-https://mofi-c4df1824.zappy5.app/collections-styling
+https://example.com/collections-styling
 צללו לעולם של קולקציות ועיצוב ויניל ייחודיים. גלו שרוולי מאסטר מקוריים של MOFI ופתרונות סטיילינג שיהפכו כל תקליט ליצירת אמנות. התחילו לעצב את האוסף שלכם עוד היום.
 
 ### אודות
-https://mofi-c4df1824.zappy5.app/about
+https://example.com/about
 הכירו את התשוקה שמאחורי MOFI – המותג שמחבר בין אומנות ויזואלית לעולם התקליטים. למה אנחנו יוצרים שרוולים חיצוניים מושלמים? קראו את הסיפור המלא והצטרפו למסע שלנו.
 
 ### צור קשר
-https://mofi-c4df1824.zappy5.app/contact
+https://example.com/contact
 יש לכם שאלה על שרוולי מאסטר של MOFI או זקוקים לייעוץ אישי לרכישה? מלאו את הטופס וקבלו מענה מהיר מצוות המומחים שלנו. נשמח לשמוע מכם ולעזור לכם למצוא את המושלם.
 
 ### Products
-https://mofi-c4df1824.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - MOFI
 
 ### Cart
-https://mofi-c4df1824.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://mofi-c4df1824.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://mofi-c4df1824.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://mofi-c4df1824.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://mofi-c4df1824.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://mofi-c4df1824.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - MOFI
 
 ### Category
-https://mofi-c4df1824.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - MOFI
 
 ### תודה רבה - MOFI
-https://mofi-c4df1824.zappy5.app/thank-you
+https://example.com/thank-you
 תודה שפנית ל-MOFI. הודעתך התקבלה בהצלחה ונחזור אליך בהקדם. אנו מתמחים במוצרי mofi record sleeves מקוריים.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://mofi-c4df1824.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://mofi-c4df1824.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://mofi-c4df1824.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -100,8 +100,8 @@ E-commerce / Art & Photography
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://mofi-c4df1824.zappy5.app/sitemap.xml
-- Robots: https://mofi-c4df1824.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://mofi-c4df1824.zappy5.app/llms-full.txt
-- Products (JSON): https://mofi-c4df1824.zappy5.app/products.json
-- Products (Google Merchant RSS): https://mofi-c4df1824.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
